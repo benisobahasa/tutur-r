@@ -1,0 +1,19 @@
+Package: tuturr
+Title: Paired Evaluation of Model Behaviour Across Language Variants
+Version: 0.1.0
+Authors@R: person("benisobahasa", role = c("aut", "cre"),
+    email = "benisobahasa@users.noreply.github.com")
+Description: Tests whether the behaviour of a language model changes when the
+    same intent is expressed differently: another language, dialect, register,
+    paraphrase or prompt version. Provides pair diagnostics, paired effect
+    estimates, cluster bootstrap intervals, exact McNemar tests, a
+    noise-adjusted instability measure and sample size planning.
+License: MIT + file LICENSE
+URL: https://github.com/benisobahasa/tutur-r
+BugReports: https://github.com/benisobahasa/tutur-r/issues
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: graphics, stats, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.1

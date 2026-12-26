@@ -1,0 +1,5 @@
+^\.github$
+^data-raw$
+^inst/proposal$
+^CITATION\.cff$
+^CONTRIBUTING\.md$
